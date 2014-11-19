@@ -1,19 +1,10 @@
 # am-server wiki!!
 
-## Gitの使い方
+#### [How To Git](https://github.com/STUDY-GRP/am-server/wiki/How-To-Git)
+Gitコマンドの使い方のメモ書きです。
 
-1. clone
-```
-$ git clone [Gitリポジトリ]
-```
-2. add
-
-3. commit
-
-4. push
-
-## Node.js
-### Node.jsのインストール
+#### Node.js
+#### Node.jsのインストール
 #### nvmのインストール
 1. nvmとは
 Node.jsのバージョン管理ツール。Windowsの場合はnvmwあります。
