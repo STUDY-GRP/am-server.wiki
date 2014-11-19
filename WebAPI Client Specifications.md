@@ -6,7 +6,8 @@
 ##### 概要
 ユーザーIDとパスワードをリクエストで受け取り、アクセストークンを返す。  
 ##### Request  
-Request URL [hostname]/api/1.0/auth/access_token
+**Request URL** [hostname]/api/1.0/auth/access_token  
+**HTTP Method** POST
 ```
 TODO:ここに記載予定。
 ```
@@ -19,7 +20,8 @@ TODO:ここに記載予定。
 ##### 概要
 出社通知をサーバーに送信する。
 ##### Request
-Request URL [hostname]/api/1.0/arrival_time
+**Request URL** [hostname]/api/1.0/arrival_time  
+**HTTP Method** POST
 ```
 TODO:ここに記載予定。
 ```
@@ -31,7 +33,8 @@ TODO:ここに記載予定。
 ##### 概要
 サーバーに退社通知を送信する。
 ##### Request
-Request URL [hostname]/api/1.0/arrival_time
+Request URL [hostname]/api/1.0/arrival_time  
+**HTTP Method** POST
 ```
 TODO:ここに記載予定。
 ```
