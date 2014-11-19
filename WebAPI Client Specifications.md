@@ -1,0 +1,41 @@
+# WebAPI Specifications - Client
+※ 2014.11.18 暫定です。変更するかもしれません。
+### *Client Side*
+***
+#### 認証API  
+##### 概要
+ユーザーIDとパスワードをリクエストで受け取り、アクセストークンを返す。  
+##### Request  
+Request URL [hostname]/api/1.0/auth/access_token
+```
+TODO:ここに記載予定。
+```
+##### Response 
+```
+TODO:ここに記載予定。
+```
+
+#### 出社API
+##### 概要
+出社通知をサーバーに送信する。
+##### Request
+Request URL [hostname]/api/1.0/arrival_time
+```
+TODO:ここに記載予定。
+```
+##### Response
+```
+TODO:ここに記載予定。
+```
+#### 退社API
+##### 概要
+サーバーに退社通知を送信する。
+##### Request
+Request URL [hostname]/api/1.0/arrival_time
+```
+TODO:ここに記載予定。
+```
+##### Response
+```
+TODO:ここに記載予定。
+```
