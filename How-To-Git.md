@@ -21,14 +21,26 @@ $ git add [filepattern]
 $ git commit -m "コメント"
 ```
 ### 5. push  
-GitHubにpushして反映する。
+#### GitHubにpushして反映する。
 ```
 $ git push [リモート名] [ブランチ]
 ```
 ※1 clone元はorigin  
 ※2 デフォルトのブランチはmaster  
+
+#### 新しく作成したブランチをリモートリポジトリにpushする。
+```
+$ git push origin [ブランチ名]
+```
+
 ### 6. pull  
 GitHubから最新の状態を取得する。
 ```
 $ git pull [リモート名] [ブランチ]
+```
+
+### 7.branch 
+新しいブランチを作成してチェックアウトする。
+```
+$ git checkout -b [ブランチ名]
 ```
