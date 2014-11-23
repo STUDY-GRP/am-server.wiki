@@ -3,7 +3,7 @@
 ### *Administrator Side*
 ***
 #### ログインAPI
-**Request URL** [hostname]/admin/api/1.0/login  
+**Request URL** https://[hostname]/admin/api/1.0/login  
 **HTTP Method** POST
 ##### 概要
 管理者ユーザーIDとパスワードでログインを行い、アクセストークンを返す。
@@ -19,7 +19,7 @@ TODO:ここに記載予定。
 ##### 概要
 管理機能からログアウトする。この時、アクセストークンを破棄する。
 ##### Request
-**Request URL** [hostname]/admin/api/1.0/logout  
+**Request URL** https://[hostname]/admin/api/1.0/logout  
 **HTTP Method** GET  
 ```
 TODO:ここに記載予定。
@@ -31,7 +31,7 @@ TODO:ここに記載予定。
 #### ユーザー登録API
 ##### 概要
 一般ユーザーを登録する。
-**Request URL** [hostname]/admin/api/1.0/user  
+**Request URL** https://[hostname]/admin/api/1.0/user  
 **HTTP Method** POST  
 ##### Request
 ```
@@ -45,7 +45,7 @@ TODO:ここに記載予定。
 ##### 概要
 ユーザーと年月を入力して勤怠情報を取得する
 ##### Request
-**Request URL** [hostname]/admin/api/1.0/attendance/*[user id]*/*[year]*/*[month]*  
+**Request URL** https://[hostname]/admin/api/1.0/attendance/*[user id]*/*[year]*/*[month]*  
 **HTTP Method** GET  
 ```
 TODO:ここに記載予定。
