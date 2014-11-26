@@ -20,7 +20,7 @@ TODO:ここに記載予定。
 ##### 概要
 出社通知をサーバーに送信する。
 ##### Request
-**Request URL** https://[hostname]/api/1.0/attendance_time 
+**Request URL** https://[hostname]/api/1.0/attendance_time  
 **HTTP Method** POST
 ```
 TODO:ここに記載予定。
