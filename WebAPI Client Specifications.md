@@ -20,7 +20,7 @@ TODO:ここに記載予定。
 ##### 概要
 出社通知をサーバーに送信する。
 ##### Request
-**Request URL** https://[hostname]/api/1.0/arrival_time  
+**Request URL** https://[hostname]/api/1.0/attendance_time 
 **HTTP Method** POST
 ```
 TODO:ここに記載予定。
@@ -33,7 +33,7 @@ TODO:ここに記載予定。
 ##### 概要
 サーバーに退社通知を送信する。
 ##### Request
-Request URL https://[hostname]/api/1.0/arrival_time  
+Request URL https://[hostname]/api/1.0/quitting_time  
 **HTTP Method** POST
 ```
 TODO:ここに記載予定。
