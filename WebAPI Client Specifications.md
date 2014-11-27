@@ -1,44 +1,80 @@
 # WebAPI Specifications - Client
-※ 2014.11.18 暫定です。変更するかもしれません。
+
 ### *Client Side*
 ***
 #### 認証API  
 ##### 概要
-ユーザーIDとパスワードをリクエストで受け取り、アクセストークンを返す。  
+クライアント側はユーザーIDとパスワード「:」で繋ぎBase64エンコードしたものをAuthorizationヘッダに付加してリクエストを送信する。サーバー側は認証を行いレスポンスとしてアクセストークンを返す。  
+ゆ
 ##### Request  
 **Request URL** https://[hostname]/api/1.0/auth/access_token  
-**HTTP Method** POST
+**HTTP Method** POST  
+**サンプルリクエスト**  
 ```
-TODO:ここに記載予定。
+POST /api/1.0/auth/access_token HTTP/1.1
+Host: [hostname]
+Authorization:Basic bXlfdXNlcmlkOnBhc3N3b3Jk
+Cache-Control:no-cache
+Connection:keep-alive
+:
+:
 ```
 ##### Response 
+**サンプルレスポンス**
 ```
-TODO:ここに記載予定。
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Cache-Control: no-store
+Pragma: no-cache
+
+{
+    "access_token" : "12asdga351ggeae36757awe...",
+    "sid" : "gasdgst4wttegs..."
+}
 ```
 
 #### 出社API
 ##### 概要
 出社通知をサーバーに送信する。
+リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。  
 ##### Request
 **Request URL** https://[hostname]/api/1.0/attendance_time  
 **HTTP Method** POST
 ```
-TODO:ここに記載予定。
+POST /api/1.0/attendance_time HTTP/1.1
+Host: [hostname]
+Authorization: Bearer ‹access_token›
+
 ```
 ##### Response
+** サンプルレスポンス**
 ```
-TODO:ここに記載予定。
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Cache-Control: no-store
+Pragma: no-cache
+
 ```
 #### 退社API
 ##### 概要
 サーバーに退社通知を送信する。
+リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。   
 ##### Request
 Request URL https://[hostname]/api/1.0/quitting_time  
 **HTTP Method** POST
+**サンプルリクエスト**
 ```
-TODO:ここに記載予定。
+POST /api/1.0/attendance_time HTTP/1.1
+Host: [hostname]
+Authorization: Bearer ‹access_token›
+
 ```
 ##### Response
+**サンプルレスポンス**
 ```
-TODO:ここに記載予定。
+HTTP/1.1 200 OK
+Content-Type: application/json;charset=UTF-8
+Cache-Control: no-store
+Pragma: no-cache
+
 ```
