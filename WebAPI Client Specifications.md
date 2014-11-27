@@ -28,8 +28,8 @@ Cache-Control: no-store
 Pragma: no-cache
 
 {
-    "access_token" : "12asdga351ggeae36757awe...",
-    "sid" : "gasdgst4wttegs..."
+    "access_token" : ‹access_token›,
+    "sid" : ‹session_id›
 }
 ```
 
