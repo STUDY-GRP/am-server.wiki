@@ -1,5 +1,7 @@
 # WebAPI Specifications - Client
 
+※ 2014.11.28 暫定です。変更するかもしれません。
+
 ### *Client Side*
 ***
 #### 認証API  
@@ -34,7 +36,7 @@ Pragma: no-cache
 
 #### 出社API
 ##### 概要
-出社通知をサーバーに送信する。
+出社通知をサーバーに送信する。  
 リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。  
 ##### Request
 **Request URL** https://[hostname]/api/1.0/attendance_time  
@@ -46,7 +48,7 @@ Authorization: Bearer ‹access_token›
 
 ```
 ##### Response
-** サンプルレスポンス**
+**サンプルレスポンス**  
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
@@ -56,14 +58,14 @@ Pragma: no-cache
 ```
 #### 退社API
 ##### 概要
-サーバーに退社通知を送信する。
+サーバーに退社通知を送信する。  
 リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。   
 ##### Request
-Request URL https://[hostname]/api/1.0/quitting_time  
-**HTTP Method** POST
-**サンプルリクエスト**
+**Request URL** https://[hostname]/api/1.0/quitting_time  
+**HTTP Method** POST  
+**サンプルリクエスト**  
 ```
-POST /api/1.0/attendance_time HTTP/1.1
+POST /api/1.0/quitting_time HTTP/1.1
 Host: [hostname]
 Authorization: Bearer ‹access_token›
 
