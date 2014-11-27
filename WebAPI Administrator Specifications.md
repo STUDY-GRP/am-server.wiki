@@ -4,7 +4,7 @@
 ***
 #### ログインAPI
 ##### 概要
-クライアント側は管理ユーザーIDとパスワード「:」で繋ぎBase64エンコードしたものをAuthorizationヘッダに付加してリクエストを送信する。サーバー側は認証を行いレスポンスとしてアクセストークンを返す。  
+クライアント側は管理ユーザーIDとパスワード「:」で繋ぎBase64エンコードしたものをAuthorizationヘッダに付加してリクエストを送信する。サーバー側は認証を行いレスポンスとしてセッションIDを返す。  
 **Request URL** https://[hostname]/admin/api/1.0/login  
 **HTTP Method** POST
 ##### Request
@@ -26,10 +26,12 @@ Cache-Control: no-store
 Pragma: no-cache
 
 {
-    "access_token" : ‹access_token›,
     "sid" : ‹session_id›
 }
 ```
+
+**※以下、Request URL以外は仮**  
+
 #### ログアウトAPI
 ##### 概要
 管理機能からログアウトする。この時、アクセストークンを破棄する。  
