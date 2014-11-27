@@ -5,7 +5,6 @@
 #### 認証API  
 ##### 概要
 クライアント側はユーザーIDとパスワード「:」で繋ぎBase64エンコードしたものをAuthorizationヘッダに付加してリクエストを送信する。サーバー側は認証を行いレスポンスとしてアクセストークンを返す。  
-ゆ
 ##### Request  
 **Request URL** https://[hostname]/api/1.0/auth/access_token  
 **HTTP Method** POST  
