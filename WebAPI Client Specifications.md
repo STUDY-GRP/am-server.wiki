@@ -20,7 +20,7 @@ Connection:keep-alive
 :
 ```
 ##### Response 
-**サンプルレスポンス**
+**サンプルレスポンス 成功時**
 ```
 HTTP/1.1 200 OK
 Content-Type: application/json;charset=UTF-8
@@ -38,6 +38,21 @@ Pragma: no-cache
 }
 ```
 
+**サンプルレスポンス エラー時**
+```
+HTTP/1.1 400 Bad Request
+Content-Type: application/json;charset=UTF-8
+Cache-Control: no-store
+Pragma: no-cache
+
+{
+    "header": {
+        "errorcode": "PE00002",
+        "message": "ユーザー名または、パスワードが不適切ですs。"
+    },
+    "body": null
+}
+```
 #### 出社API
 ##### 概要
 出社通知をサーバーに送信する。  
