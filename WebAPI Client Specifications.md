@@ -28,7 +28,13 @@ Cache-Control: no-store
 Pragma: no-cache
 
 {
-    "access_token" : ‹access_token›
+    "header": {
+        "errorcode": "",
+        "message": ""
+    },
+    "body": {
+        "access_token": "9a811305e34a163025cdb46ed238b7ef20c18bd649d95ab8fd6f60cca07d911e07e70c639d6bd5398b724d118ed9eebf57b85cc9ab09800e8ef5dceeef2c9e39"
+    }
 }
 ```
 
