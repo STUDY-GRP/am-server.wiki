@@ -74,6 +74,13 @@ Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
 Pragma: no-cache
 
+{
+    "header": {
+        "errorcode": "",
+        "message": ""
+    },
+    "body": null
+}
 ```
 #### 退社API
 ##### 概要
@@ -97,4 +104,11 @@ Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
 Pragma: no-cache
 
+{
+    "header": {
+        "errorcode": "",
+        "message": ""
+    },
+    "body": null
+}
 ```
