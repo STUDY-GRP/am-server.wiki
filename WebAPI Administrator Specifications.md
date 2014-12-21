@@ -125,7 +125,7 @@ Pragma: no-cache
 ```
 POST /admin/api/1.0/user HTTP/1.1
 Host: [hostname]
-Authorization: Bearer ‹access_token›
+Set-Cookie:sessionid=7f2723289705...5d5b08d9f4;
 
 {
     "user_id" : <user_id>,
@@ -145,15 +145,15 @@ Pragma: no-cache
 #### 勤怠取得API
 ##### 概要
 ユーザーと年月を入力して勤怠情報を取得する  
-リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。  
+この時、セッションIDはCookieとしてリクエストヘッダに含んで送信する。    
 ##### Request
-**Request URL** https://[hostname]/admin/api/1.0/attendance/*[user id]*/*[year]*/*[month]*  
+**Request URL** https://[hostname]/admin/api/1.0/attendance/*<user id>*/*<year>*/*<month>*  
 **HTTP Method** GET    
 **サンプルリクエスト**
 ```
-POST /admin/api/1.0/attendance/[user id]/[year]/[month] HTTP/1.1
+POST /admin/api/1.0/attendance/user01/2014/11 HTTP/1.1
 Host: [hostname]
-Authorization: Bearer ‹access_token›
+Set-Cookie:sessionid=7f2723289705...5d5b08d9f4;
 ```
 ##### Response
 **サンプルレスポンス**
@@ -164,10 +164,27 @@ Cache-Control: no-store
 Pragma: no-cache
 
 {
-    "year" : <year>,
-    "month" : <month>,
-    "list" :[ 
-        {"day": <day>, "attendance_time" <attendance_time>, "quitting_time": <quitting_time>}, ...
-    ]
+    "header": {
+        "errorcode": "",
+        "message": ""
+    },
+    "body": {
+        "year": 2014,
+        "month": 11,
+        "list": [
+            {
+                "workday": "2014-11-04",
+                "starttime": "09:00",
+                "endtime": "18:00"
+            },
+:
+:
+            {
+                "workday": "2014-11-28",
+                "starttime": "09:00",
+                "endtime": "18:00"
+            }
+        ]
+    }
 }
 ```
