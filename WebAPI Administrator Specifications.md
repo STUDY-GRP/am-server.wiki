@@ -70,7 +70,7 @@ Pragma: no-cache
 ##### 概要
 ユーザー情報を検索する。  
 この時、セッションIDはCookieとしてリクエストヘッダに含んで送信する。  
-**Request URL** https://[hostname]/admin/api/1.0/search?limit=<取得上限>&offset=<開始位置>
+**Request URL** https://[hostname]/admin/api/1.0/search?limit=<取得上限>&offset=<開始位置>  
 **HTTP Method** GET  
 ##### Request
 **サンプルリクエスト**
