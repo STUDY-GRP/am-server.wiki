@@ -117,7 +117,7 @@ Pragma: no-cache
 #### ユーザー登録API
 ##### 概要
 一般ユーザーを登録する。  
-リクエスト時にはアクセストークンをAuthorizationヘッダーに含む形で送信する。  
+この時、セッションIDはCookieとしてリクエストヘッダに含んで送信する。   
 **Request URL** https://[hostname]/admin/api/1.0/user  
 **HTTP Method** POST  
 ##### Request
@@ -128,11 +128,21 @@ Host: [hostname]
 Cookie:sessionid=7f2723289705...5d5b08d9f4;
 
 {
-    "user_id" : <user_id>,
-    "password": <password>,
-    "user_name": <username>
+  "userid": "user31"
+  , "username": "テストユーザー３１"
+  , "password": "password"
+  , "repassword": "password"
 }
 ```
+- userid  
+  - ユーザーID。必須項目、半角英数字、6文字。  
+- username  
+  - ユーザー名。必須項目、20文字。  
+- password  
+  - パスワード。必須項目、半角英数字、8文字〜16文字。  
+- repassword  
+  - パスワード（再入力）。必須項目、半角英数字、8文字〜16文字。  
+
 ##### Response
 **サンプルレスポンス**
 ```
@@ -141,6 +151,13 @@ Content-Type: application/json;charset=UTF-8
 Cache-Control: no-store
 Pragma: no-cache
 
+{
+    "header": {
+        "errorcode": "",
+        "message": ""
+    },
+    "body": null
+}
 ```
 #### 勤怠取得API
 ##### 概要
