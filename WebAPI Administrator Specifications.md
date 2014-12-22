@@ -47,7 +47,7 @@ Pragma: no-cache
 ```
 GET /admin/api/1.0/logout HTTP/1.1
 Host: [hostname]
-Set-Cookie: sessionid=cf589e7020964d961c...48f8f1a86a55930a9f4;
+Cookie: sessionid=cf589e7020964d961c...48f8f1a86a55930a9f4;
 ```
 ##### Response
 **サンプルレスポンス**
@@ -77,7 +77,7 @@ Pragma: no-cache
 ```
 GET /admin/api/1.0/user/search HTTP/1.1
 Host: [hostname]
-Set-Cookie: sessionid=cf589e7020964d961c...48f8f1a86a55930a9f4;
+Cookie: sessionid=cf589e7020964d961c...48f8f1a86a55930a9f4;
 
 ```
 ##### Response
@@ -125,7 +125,7 @@ Pragma: no-cache
 ```
 POST /admin/api/1.0/user HTTP/1.1
 Host: [hostname]
-Set-Cookie:sessionid=7f2723289705...5d5b08d9f4;
+Cookie:sessionid=7f2723289705...5d5b08d9f4;
 
 {
     "user_id" : <user_id>,
@@ -153,7 +153,7 @@ Pragma: no-cache
 ```
 POST /admin/api/1.0/attendance/user01/2014/11 HTTP/1.1
 Host: [hostname]
-Set-Cookie:sessionid=7f2723289705...5d5b08d9f4;
+Cookie:sessionid=7f2723289705...5d5b08d9f4;
 ```
 ##### Response
 **サンプルレスポンス**
