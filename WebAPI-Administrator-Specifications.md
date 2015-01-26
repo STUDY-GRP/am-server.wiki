@@ -32,7 +32,7 @@ Pragma: no-cache
         "errorcode": "",
         "message": ""
     },
-    "body": null
+    "body": {username: "テスト太郎"}
 }
 ```
 
